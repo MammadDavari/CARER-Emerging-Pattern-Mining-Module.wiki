@@ -13,16 +13,16 @@
 * In the Configuration file all the tags within "DataSet" node belongs to the configuration of the dataset
 * All activity labels should be under the "Activity_Label" node, otherwise the activity label would be ?????? in the preprocessing phase
 * "Event_Format_Regex" is a regular expression that matches the event lines in the dataset and groups them such that:
-1. first group specifies the YEAR within which the event happened
-2. second group specifies the MONTH within which the event happened
-3. third group specifies the DAY within which the event happened
-4. forth group specifies the HOUR within which the event happened
-5. fifth group specifies the MINUTE within which the event happened
-6. sixth group specifies the SECOND within which the event happened
-7. seventh group specifies the MILLISECOND within which the event happened
-8. eighth group specifies the SENSOR NAME of the event
-9. ninth group specifies the VALUE that the sensor read
-10. tenth group specifies the ACTIVITY LABEL if exists
+     1. first group specifies the YEAR within which the event happened
+     2. second group specifies the MONTH within which the event happened
+     3. third group specifies the DAY within which the event happened
+     4. forth group specifies the HOUR within which the event happened
+     5. fifth group specifies the MINUTE within which the event happened
+     6. sixth group specifies the SECOND within which the event happened
+     7. seventh group specifies the MILLISECOND within which the event happened
+     8. eighth group specifies the SENSOR NAME of the event
+     9. ninth group specifies the VALUE that the sensor read
+     10. tenth group specifies the ACTIVITY LABEL if exists
 	   
 * Set your desired directories if necessary
 * Set minimum support and minimum discriminative power of your choice
